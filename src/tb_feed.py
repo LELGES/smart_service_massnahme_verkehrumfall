@@ -19,7 +19,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--modus", choices=["historie", "live"], default="historie")
     ap.add_argument("--von", default="2026-09-01")
-    ap.add_argument("--bis", default=None, help="historie: nur Unfaelle vor diesem Datum senden (z. B. 2026-09-01)")
+    ap.add_argument("--bis", default=None, help="historie: nur Unfaelle vor diesem Datum senden")
     ap.add_argument("--pause", type=float, default=1.0)
     ap.add_argument("--test", action="store_true")
     a = ap.parse_args()
@@ -65,7 +65,7 @@ def main():
             time.sleep(a.pause)
         elif i % 100 == 0:
             print(f"{i} Meldungen gesendet")
-            time.sleep(1.0)        # Rule Engine und Analyse-Service hinterherkommen lassen
+            time.sleep(1.0)
 
     if client:
         time.sleep(2)

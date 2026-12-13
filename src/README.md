@@ -50,7 +50,7 @@ docker compose logs -f thingsboard-ce
 
 ```bash
 pip install paho-mqtt pandas
-python tb_feed.py --modus historie       # alle Unfälle 2025/2026, dauert ca. 10–15 Minuten
+python tb_feed.py --modus historie       # alle Unfälle 2025/2026
 python tb_feed.py --test                 
 ```
 
